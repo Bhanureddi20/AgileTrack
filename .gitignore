@@ -1,0 +1,23 @@
+# Java / Spring Boot
+agiletrack/target/
+*.class
+*.log
+
+# Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+
+# React / Node
+agiletrack-frontend/node_modules/
+agiletrack-frontend/dist/
+
+# Environment and secrets
+.env
+.env.*
+application-local.properties
+
+# OS
+Thumbs.db
+.DS_Store
